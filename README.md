@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1000&color=A1A1AA&center=true&vCenter=true&width=580&lines=Building+full-stack+web+apps+with+MERN+%26+FastAPI;Solving+DSA+problems+in+C%2B%2B+%26+Java;Focused+on+clean+architecture+%26+minimal+dark+interfaces" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1000&color=A1A1AA&center=true&vCenter=true&width=480&lines=Full-stack+web+apps+with+MERN+%26+FastAPI;Solving+DSA+in+C%2B%2B+%26+Java;Clean+architecture+%26+minimal+dark+UI" alt="Typing SVG" />
 </p>
 
 <!-- Minimal Monochrome Connect Row -->
@@ -35,7 +35,7 @@
     <td width="100%" valign="top">
       <h3><code>01</code> &nbsp; ABOUT</h3>
       <p>
-        I'm <b>Bhavik Manoj Raghit</b>, a second-year <b>Computer Science & Engineering</b> student at <b>YCCE, Nagpur</b> (Class of 2029). I enjoy engineering full-stack web applications end-to-end—from designing clean APIs and database schemas to building fast, distraction-free dark-mode interfaces.
+        I'm <b>Bhavik Manoj Ragit</b>, a second-year <b>Computer Science &amp; Engineering</b> student at <b>YCCE, Nagpur</b> (Class of 2029). I enjoy engineering full-stack web applications end-to-end—from designing clean APIs and database schemas to building fast, distraction-free dark-mode interfaces.
       </p>
       <p>
         <code><b>CURRENTLY BUILDING</b></code> &nbsp; <a href="https://tarktrade.in"><b>TARK</b></a> — NSE stock market intelligence &amp; paper-trading platform<br/>
